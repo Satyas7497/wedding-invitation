@@ -5,3 +5,6 @@
 video/node_modules/
 video/music.wav
 video/preview/
+
+# Card rendering tool
+card/node_modules/

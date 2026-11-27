@@ -1,0 +1,197 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Satya weds Lakshmi · folded wedding card (237 × 185 mm, fold at centre)</title>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Great+Vibes&family=Cinzel:wght@500;700;900&display=swap" rel="stylesheet">
+<style>
+  /* Printer template: 23.7 cm × 18.5 cm sheet incl. bleed, folded in the middle.
+     Each panel is 118.5 × 185 mm. Backgrounds run to the edge (bleed);
+     all text/ornaments stay ≥ 9 mm from the sheet edge and ≥ 8 mm from the fold. */
+  @page{size:237mm 185mm;margin:0}
+  *{margin:0;padding:0;box-sizing:border-box}
+  html,body{background:#888}
+  body{font-family:"Cormorant Garamond",Georgia,serif;color:#4a1030;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+  .sheet{position:relative;width:237mm;height:185mm;overflow:hidden;display:flex;page-break-after:always;break-after:page;
+    background:
+      radial-gradient(ellipse at 25% 45%,rgba(236,64,122,.07),transparent 55%),
+      radial-gradient(ellipse at 75% 45%,rgba(236,64,122,.07),transparent 55%),
+      linear-gradient(160deg,#fffaf3,#fbf1e2)}
+  .sheet + .sheet{margin-top:6mm}
+  .tex{position:absolute;inset:0;opacity:.5;mix-blend-mode:multiply;pointer-events:none}
+  .panel{position:relative;width:118.5mm;height:185mm}
+  /* frame: 7 mm from outer edges, 7 mm from fold */
+  .frame{position:absolute;inset:7mm;border:1.1mm solid #b0174f;border-radius:2.5mm}
+  .frame::before{content:"";position:absolute;inset:1.1mm;border:.35mm solid #c9a04a;border-radius:1.6mm}
+  .frame::after{content:"";position:absolute;inset:2.4mm;border:.25mm dashed rgba(201,160,74,.8);border-radius:1.2mm}
+  .corner{position:absolute;width:17mm;height:17mm}
+  .corner.tl{left:7.6mm;top:7.6mm}.corner.tr{right:7.6mm;top:7.6mm;transform:scaleX(-1)}
+  .corner.bl{left:7.6mm;bottom:7.6mm;transform:scaleY(-1)}.corner.br{right:7.6mm;bottom:7.6mm;transform:scale(-1,-1)}
+  .content{position:absolute;left:14mm;right:14mm;top:13mm;bottom:13mm;display:flex;flex-direction:column;align-items:center;text-align:center}
+  .gold{background:linear-gradient(180deg,#d9a144 0%,#9c5f17 50%,#c58a2c 75%,#7d4a10 100%);-webkit-background-clip:text;background-clip:text;color:transparent;padding:0 .2em}
+  .pink{color:#a3124e}
+  .script{font-family:"Great Vibes",cursive;font-weight:400;line-height:1}
+  .cin{font-family:"Cinzel",serif;text-transform:uppercase}
+  .label{font-family:"Cinzel",serif;text-transform:uppercase;letter-spacing:.28em;font-size:2.7mm;color:#a3124e;font-weight:500}
+  .ital{font-style:italic}
+  .div{width:44mm;height:4mm;margin:2mm 0}
+  .mandala{position:absolute;left:50%;top:50%;width:92mm;height:92mm;transform:translate(-50%,-50%);opacity:.07}
+  .garland{position:absolute;left:9.5mm;right:9.5mm;top:9.5mm;height:13mm}
+  .fold-note{display:none}
+</style>
+</head>
+<body>
+
+<!-- ======================= OUTSIDE: left = back cover, right = front cover ======================= -->
+<div class="sheet" id="outside">
+  <svg class="tex" width="100%" height="100%"><filter id="pt"><feTurbulence type="fractalNoise" baseFrequency=".9" numOctaves="2" seed="4"/><feColorMatrix values="0 0 0 0 .55  0 0 0 0 .42  0 0 0 0 .3  0 0 0 .08 0"/></filter><rect width="100%" height="100%" filter="url(#pt)"/></svg>
+
+  <!-- back cover -->
+  <div class="panel">
+    <div class="frame"></div><svg class="corner tl"></svg><svg class="corner tr"></svg><svg class="corner bl"></svg><svg class="corner br"></svg>
+    <svg class="mandala" viewBox="-100 -100 200 200"></svg>
+    <div class="content" style="justify-content:center;gap:0">
+      <svg class="lotus" viewBox="-60 -40 120 50" style="width:26mm;height:11mm"></svg>
+      <p class="script gold" style="font-size:11mm;margin-top:4mm;line-height:1.05">Eagerly Awaiting<br>Your Arrival</p>
+      <svg class="div" viewBox="0 0 430 40"></svg>
+      <p style="font-size:4.3mm;font-weight:600;line-height:1.55">Sri Chandaka Apparao<br>&amp; Smt. Satyavathi</p>
+      <p style="font-size:4.3mm;font-weight:600;line-height:1.55;margin-top:3mm">Sri Chandaka Srinu<br>&amp; Smt. Vijaya</p>
+      <p class="ital pink" style="font-size:4mm;margin-top:9mm">Yours sincerely</p>
+      <p class="gold" style="font-size:4.6mm;font-weight:700;line-height:1.45">Sri Chandaka Yesu<br>&amp; Smt. Vijayalakshmi</p>
+      <svg class="div" viewBox="0 0 430 40" style="margin-top:9mm"></svg>
+      <p class="label" style="font-size:2.4mm">‖ Shubhamastu ‖</p>
+    </div>
+  </div>
+
+  <!-- front cover -->
+  <div class="panel">
+    <div class="frame"></div><svg class="corner tl"></svg><svg class="corner tr"></svg><svg class="corner bl"></svg><svg class="corner br"></svg>
+    <svg class="garland" viewBox="0 0 1000 130" preserveAspectRatio="none"></svg>
+    <svg class="mandala" viewBox="-100 -100 200 200" style="top:58%"></svg>
+    <div class="content" style="top:20mm">
+      <div style="position:relative;width:54mm;height:58mm">
+        <svg class="arch" viewBox="0 0 200 215" style="position:absolute;inset:0;width:100%;height:100%"></svg>
+        <div style="position:absolute;left:12.5mm;top:16mm;width:29mm;height:29mm;border-radius:50%;overflow:hidden;
+          box-shadow:0 0 0 .7mm #fffaf3,0 0 0 1.1mm #c9a04a">
+          <img src="../photos/ganesha.jpg" style="width:100%;height:100%;object-fit:cover;display:block">
+        </div>
+      </div>
+      <p class="cin gold" style="font-size:3.9mm;font-weight:700;letter-spacing:.06em;margin-top:2mm">‖ Om Ganeshaya Namaha ‖</p>
+      <p class="ital pink" style="font-size:4.6mm;margin-top:7mm">The</p>
+      <p class="cin gold" style="font-size:8.6mm;font-weight:900;letter-spacing:.1em;line-height:1.1">Chandaka</p>
+      <p class="ital pink" style="font-size:4.6mm">Family's</p>
+      <p class="script gold" style="font-size:15mm;margin-top:1.5mm;line-height:.95">Wedding<br>Invitation</p>
+      <svg class="div" viewBox="0 0 430 40" style="margin-top:3mm"></svg>
+      <p class="cin" style="font-size:3.4mm;letter-spacing:.3em;color:#4a1030">18 · 12 · 2026</p>
+    </div>
+  </div>
+</div>
+
+<!-- ======================= INSIDE: left = blessings + photo, right = invitation details ======================= -->
+<div class="sheet" id="inside">
+  <svg class="tex" width="100%" height="100%"><rect width="100%" height="100%" filter="url(#pt)"/></svg>
+
+  <!-- inside left -->
+  <div class="panel">
+    <div class="frame"></div><svg class="corner tl"></svg><svg class="corner tr"></svg><svg class="corner bl"></svg><svg class="corner br"></svg>
+    <svg class="mandala" viewBox="-100 -100 200 200"></svg>
+    <div class="content" style="justify-content:space-between">
+      <p class="label">‖ Sri Rastu · Shubhamastu ‖</p>
+      <p class="script gold" style="font-size:10.5mm">With Divine Blessings</p>
+      <p style="font-size:3.8mm;line-height:1.45">of the late <b class="pink" style="font-weight:600">Smt. Chandaka Achhieyamma</b><br>&amp; the late <b class="pink" style="font-weight:600">Sri Karroti Simhachalam</b></p>
+      <div style="width:50mm;height:64mm;border-radius:25mm 25mm 2mm 2mm;overflow:hidden;
+        box-shadow:0 0 0 .9mm #fffaf3,0 0 0 1.3mm #c9a04a,0 0 0 2.4mm rgba(176,23,79,.18),0 3mm 5mm rgba(80,20,40,.25)">
+        <img src="../photos/couple.jpg" style="width:100%;height:100%;object-fit:cover;object-position:50% 18%;display:block">
+      </div>
+      <p style="font-size:6.4mm;font-weight:700"><span class="gold">Satya</span> <span style="color:#d6234a;font-size:.8em">❤</span> <span class="gold">Lakshmi</span></p>
+      <p style="font-size:3.7mm;line-height:1.45"><b style="font-weight:700">Sri Chandaka Apparao (Abbu) &amp; family</b><br>extend this auspicious invitation<br>to you and your family.</p>
+    </div>
+  </div>
+
+  <!-- inside right -->
+  <div class="panel">
+    <div class="frame"></div><svg class="corner tl"></svg><svg class="corner tr"></svg><svg class="corner bl"></svg><svg class="corner br"></svg>
+    <svg class="mandala" viewBox="-100 -100 200 200"></svg>
+    <div class="content" style="justify-content:space-between">
+      <p class="ital" style="font-size:3.9mm;line-height:1.35">We cordially invite you to grace<br>the auspicious wedding of</p>
+      <div>
+        <p class="ital pink" style="font-size:3.6mm">Chiranjeevi</p>
+        <p class="cin gold" style="font-size:5.6mm;font-weight:900;letter-spacing:.05em;line-height:1.15">Veera Satya Sai Kumar</p>
+        <p style="font-size:3.4mm;line-height:1.35;margin-top:.6mm"><span class="ital">Eldest son of</span> <b style="font-weight:600">Sri Chandaka Yesu<br>&amp; Smt. Vijayalakshmi</b></p>
+      </div>
+      <p class="script pink" style="font-size:9mm;line-height:.9">weds</p>
+      <div>
+        <p class="ital pink" style="font-size:3.6mm">Chi. La. Sow.</p>
+        <p class="cin gold" style="font-size:5.6mm;font-weight:900;letter-spacing:.05em;line-height:1.15">Lakshmi Tanuja</p>
+        <p style="font-size:3.4mm;line-height:1.35;margin-top:.6mm"><span class="ital">Only daughter of</span> <b style="font-weight:600">Sri Manda Sanyasi Rao<br>&amp; Smt. Suritalli</b></p>
+      </div>
+      <svg class="div" viewBox="0 0 430 40" style="margin:0"></svg>
+      <div>
+        <p class="script gold" style="font-size:9.5mm">Sumuhurtham</p>
+        <p class="cin" style="font-size:3.5mm;letter-spacing:.12em;margin-top:.8mm">Friday · 18 December 2026</p>
+        <p class="cin gold" style="font-size:6mm;font-weight:700;letter-spacing:.08em;line-height:1.25">Night · 8:04 PM</p>
+        <p class="ital" style="font-size:3.1mm;line-height:1.4;color:#6a2a48">Sri Parabhava Nama Samvatsaram · Margashira Shuddha Navami<br>Revati Nakshatram · Karkataka Lagnam</p>
+      </div>
+      <svg class="div" viewBox="0 0 430 40" style="margin:0"></svg>
+      <div>
+        <p class="label">Kalyana Vedika · Venue</p>
+        <p class="cin gold" style="font-size:4mm;font-weight:700;letter-spacing:.02em;line-height:1.3;margin-top:.8mm;white-space:nowrap">Lorry Owners Function Hall (A/C)</p>
+        <p style="font-size:3.7mm;font-weight:600">Yeleswaram · Kakinada District</p>
+      </div>
+      <p style="font-size:3.6mm"><span class="label" style="font-size:2.5mm">Vindu · Dinner</span>&nbsp; from <b style="font-weight:700" class="pink">7:00 PM</b> onwards</p>
+    </div>
+  </div>
+</div>
+
+<script>
+/* ---------- original ornaments ---------- */
+const P='#b0174f', G='#c9a04a', LP='#e85d8f';
+// corner: paisley curl + small lotus bud + dots
+const CORNER=`<g fill="none" stroke="${G}" stroke-width="2.2" stroke-linecap="round">
+  <path d="M8 92 C8 40 40 8 92 8"/><path d="M18 92 C18 50 50 18 92 18" stroke-width="1.2"/>
+  <path d="M30 30 C46 18 64 24 62 40 C60 54 42 54 40 44 C38 36 48 32 52 38"/></g>
+  <path d="M30 30 C26 16 34 6 44 4 C40 14 40 22 30 30Z" fill="${P}"/>
+  <path d="M30 30 C16 26 6 34 4 44 C14 40 22 40 30 30Z" fill="${P}"/>
+  <circle cx="30" cy="30" r="5" fill="${G}"/>
+  <circle cx="72" cy="12" r="2.6" fill="${P}"/><circle cx="12" cy="72" r="2.6" fill="${P}"/>
+  <circle cx="84" cy="9" r="1.8" fill="${G}"/><circle cx="9" cy="84" r="1.8" fill="${G}"/>`;
+document.querySelectorAll('.corner').forEach(s=>{s.setAttribute('viewBox','0 0 100 100');s.innerHTML=CORNER;});
+
+const DIV=`<path d="M12 20 H168 M418 20 H262" stroke="${G}" stroke-width="3"/>
+  <path d="M172 20 C186 4 200 4 215 20 C230 36 244 36 258 20 M258 20 C244 4 230 4 215 20 C200 36 186 36 172 20" stroke="${G}" stroke-width="3" fill="none"/>
+  <circle cx="215" cy="20" r="6" fill="${P}"/><circle cx="168" cy="20" r="3.5" fill="${P}"/><circle cx="262" cy="20" r="3.5" fill="${P}"/>`;
+document.querySelectorAll('svg.div').forEach(s=>s.innerHTML=DIV);
+
+// faint mandala watermark
+const MAND=(()=>{let s=`<g fill="none" stroke="${P}" stroke-width=".7">`;[16,30,46,62,80,96].forEach(r=>s+=`<circle r="${r}"/>`);
+  for(let i=0;i<24;i++){const a=i*15;s+=`<ellipse cx="0" cy="-38" rx="6" ry="12" transform="rotate(${a})"/><ellipse cx="0" cy="-71" rx="8" ry="14" transform="rotate(${a+7.5})"/>`;}
+  return s+'</g>';})();
+document.querySelectorAll('svg.mandala').forEach(s=>s.innerHTML=MAND);
+
+// lotus
+document.querySelectorAll('svg.lotus').forEach(s=>s.innerHTML=`
+  <path d="M0 6 C-10 -8 -6 -28 0 -36 C6 -28 10 -8 0 6Z" fill="${P}"/>
+  <path d="M0 6 C-18 2 -26 -16 -24 -26 C-12 -20 -4 -10 0 6Z" fill="${LP}"/><path d="M0 6 C18 2 26 -16 24 -26 C12 -20 4 -10 0 6Z" fill="${LP}"/>
+  <path d="M0 6 C-26 8 -42 -4 -46 -12 C-30 -12 -12 -6 0 6Z" fill="#f29bb8"/><path d="M0 6 C26 8 42 -4 46 -12 C30 -12 12 -6 0 6Z" fill="#f29bb8"/>
+  <path d="M-56 8 H56" stroke="${G}" stroke-width="2.5"/><circle cx="-56" cy="8" r="3" fill="${G}"/><circle cx="56" cy="8" r="3" fill="${G}"/>`);
+
+// temple arch around Ganesha
+document.querySelectorAll('svg.arch').forEach(s=>s.innerHTML=`
+  <g fill="none" stroke="${G}" stroke-linecap="round" stroke-linejoin="round">
+   <path d="M22 210 V96 C22 60 46 44 58 44 C66 26 82 18 100 18 C118 18 134 26 142 44 C154 44 178 60 178 96 V210" stroke-width="3.2"/>
+   <path d="M34 210 V100 C34 70 54 56 64 56 C72 40 86 32 100 32 C114 32 128 40 136 56 C146 56 166 70 166 100 V210" stroke-width="1.4"/>
+   <path d="M14 210 H186" stroke-width="3.2"/></g>
+  <path d="M100 18 C94 10 96 2 100 -4 C104 2 106 10 100 18Z" fill="${P}" transform="translate(0 4)"/>
+  <circle cx="100" cy="6" r="3" fill="${G}"/>
+  ${[0,1,2,3,4,5,6].map(i=>`<circle cx="${22}" cy="${110+i*14}" r="2.4" fill="${i%2?G:P}"/><circle cx="${178}" cy="${110+i*14}" r="2.4" fill="${i%2?G:P}"/>`).join('')}`);
+
+// hanging garland strings (jasmine + rose + gold) across the top of the front cover
+document.querySelectorAll('svg.garland').forEach(s=>{let h=`<path d="M0 6 Q250 40 500 6 Q750 40 1000 6" stroke="${G}" stroke-width="5" fill="none"/>`;
+  for(let i=0;i<11;i++){const x=45+i*91, len=46+((i%2)?26:0)+(i===5?18:0);
+    h+=`<path d="M${x} 14 V${len}" stroke="${G}" stroke-width="2"/>`;
+    for(let k=0;k<4;k++){const y=20+k*((len-14)/4); h+=`<ellipse cx="${x}" cy="${y}" rx="5" ry="6.5" fill="#fffdf7" stroke="#e7d9c0" stroke-width="1"/>`;}
+    h+=`<g transform="translate(${x} ${len+8})">${[0,72,144,216,288].map(r=>`<ellipse cx="0" cy="-6" rx="5" ry="8" fill="${i%2?P:LP}" transform="rotate(${r})"/>`).join('')}<circle r="4" fill="${G}"/></g>`;}
+  s.innerHTML=h;});
+</script>
+</body>
+</html>
