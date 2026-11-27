@@ -1,0 +1,7 @@
+# Netlify local settings
+.netlify/
+
+# Video tooling: installed tools and temporary files (re-create with `npm install` in video/)
+video/node_modules/
+video/music.wav
+video/preview/
