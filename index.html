@@ -363,6 +363,8 @@
 
   footer{background:var(--maroon-deep);color:var(--gold-lt);text-align:center;padding:3rem 1rem;font-size:.9rem}
   footer .script{font-size:2.6rem;display:block;margin-bottom:.4rem}
+  /* script swashes (S, L, W...) reach outside the letter box; give the gold fill room so no phone clips them */
+  footer .script.gold-text{padding:.3em .55em .32em;margin:-.3em -.55em calc(.4rem - .32em)}
 
   /* reveal */
   .reveal{opacity:0;transform:translateY(40px);transition:opacity 1s ease, transform 1s cubic-bezier(.2,.7,.2,1)}
